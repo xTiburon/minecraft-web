@@ -1,6 +1,6 @@
 {
  "_": "Historial de jugadores conectados. Lo escribe .github/workflows/historial-jugadores.yml cada hora. t = milisegundos UTC, n = jugadores (pico del bloque de 2 h). Se conservan 30 días.",
- "updated": 1796715194625,
+ "updated": 1796760926856,
  "record": {
   "n": 230,
   "t": 1794866400000
@@ -229,6 +229,10 @@
   {
    "t": 1796709600000,
    "n": 111
+  },
+  {
+   "t": 1796760000000,
+   "n": 176
   }
  ]
 }
