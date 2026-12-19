@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://www.planetmc.net/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -108,7 +108,7 @@
   </url>
   <url>
     <loc>https://www.planetmc.net/guias/faq</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
